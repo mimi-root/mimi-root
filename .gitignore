@@ -1,0 +1,10 @@
+# 构建产物与本地配置
+manager/.gradle/
+manager/build/
+manager/app/build/
+manager/local.properties
+manager/.idea/
+*.iml
+dist/
+build-android/
+*.o

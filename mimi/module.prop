@@ -1,0 +1,6 @@
+id=mimi
+name=Mimi
+version=v0.2-beta
+versionCode=2
+author=Mimi
+description=Mimi: own userland root daemon: deny by default, per-app allowlist plugin, su IPC over Unix seqpacket

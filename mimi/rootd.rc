@@ -1,0 +1,14 @@
+# Mimi rootd init service.
+# SELinux label requested as ksu; start once boot has completed.
+# NOTE: verified only by reading; whether this device's KernelSU loads module
+#       .rc files and accepts seclabel u:r:ksu:s0 is still TODO.
+
+service rootd /data/adb/modules/mimi/rootd
+    class late_start
+    user root
+    group root
+    seclabel u:r:ksu:s0
+    disabled
+
+on property:sys.boot_completed=1
+    start rootd
