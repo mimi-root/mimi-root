@@ -19,9 +19,21 @@ Mimi 是一套自研的 Android 用户态 Root 权限管理方案：KernelSU/Mag
 - 允许后以 root 身份执行 `/system/bin/sh -c <cmd>`，返回退出码。
 - 管理端四个页面：首页（模式开关）、白名单（增删）、日志、关于。
 
+## 模块组成
+
+| 目录 | 作用 |
+|---|---|
+| `mimi/` | 主模块：rootd、su、allowlist.so、deny.so |
+| `mimi-safe-mode/` | 救砖模块：开机给主模块写 `disable` 并停止 rootd |
+| `mimi-uninstaller/` | 卸载模块：清理主模块目录与残留文件 |
+| `manager/` | Android 管理端（Kotlin + Compose） |
+
+`mimi-safe-mode` 和 `mimi-uninstaller` 是独立的 KernelSU/Magisk 模块，用
+`sh package-extras.sh` 打包为 `dist/mimi-safe-mode.zip`、`dist/mimi-uninstaller.zip`。
+
 ## 安装
 
-模块 zip 在 Releases / 构建产物里，刷入方式、白名单配置、救砖步骤见
+模块 zip 在 Releases / 构建产物里，刷入方式、白名单配置、救砖与卸载步骤见
 [INSTALL.md](INSTALL.md)。
 
 安全警告与责任声明见 [SECURITY.md](SECURITY.md)。

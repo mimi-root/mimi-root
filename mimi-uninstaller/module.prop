@@ -1,0 +1,6 @@
+id=mimi-uninstaller
+name=Mimi Uninstaller
+version=v0.1
+versionCode=1
+author=Mimi
+description=Mimi 卸载模块：刷入重启后清理 mimi 主模块及运行时残留
