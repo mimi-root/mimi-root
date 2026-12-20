@@ -59,7 +59,7 @@ su -c 'sh /data/adb/modules/mimi/avc-rules.sh'
 
 默认 `mode` 为 `deny`，即全部拒绝。两种方式放行：
 
-### 方式 A：管理端 App（Mimi Manager）
+### 方式 A：管理端 App（Mimi Root）
 
 在“白名单”页输入包名添加，在首页打开“启用白名单”开关。
 

@@ -1,10 +1,10 @@
-# Mimi Manager
+# Mimi Root
 
 Mimi root 权限管控的 Android 原生管理端（Kotlin + Jetpack Compose + Material 3）。
 
 - 仓库：<https://github.com/mimi-root/mimi-root>
 - 包名 / applicationId：`com.mimi.manager`
-- 应用名：Mimi Manager
+- 应用名：Mimi Root
 - 最低系统：Android 12（API 31），targetSdk 35
 - 仅支持 arm64-v8a
 - 版本：v0.2-beta（versionCode 2）

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 自适应图标前景：Q版女孩（圆脸、齐刘海、双丸子头） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 左侧丸子头 -->
+    <path android:fillColor="#FF9BB3"
+        android:pathData="M31,38 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <!-- 右侧丸子头 -->
+    <path android:fillColor="#FF9BB3"
+        android:pathData="M77,38 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <!-- 丸子头内 - 发圈 -->
+    <path android:fillColor="#FFE3ED"
+        android:pathData="M31,33 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path android:fillColor="#FFE3ED"
+        android:pathData="M77,33 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+
+    <!-- 头发（后层） -->
+    <path android:fillColor="#4A3B47"
+        android:pathData="M54,28 C37,28 27,40 27,56 C27,68 33,74 39,80 L69,80 C75,74 81,68 81,56 C81,40 71,28 54,28 Z" />
+
+    <!-- 脸 -->
+    <path android:fillColor="#FFE8E4"
+        android:pathData="M54,36 C41,36 33,46 33,58 C33,70 42,79 54,79 C66,79 75,70 75,58 C75,46 67,36 54,36 Z" />
+
+    <!-- 齐刘海（覆盖额头） -->
+    <path android:fillColor="#5A4855"
+        android:pathData="M54,30 C41,30 31,40 30,52 C35,47 40,44 46,44 C49,44 51,46 54,46 C57,46 59,44 62,44 C68,44 73,47 78,52 C77,40 67,30 54,30 Z" />
+
+    <!-- 左侧头发 -->
+    <path android:fillColor="#5A4855"
+        android:pathData="M30,50 C26,58 26,68 30,76 C31,68 32,60 35,54 Z" />
+    <!-- 右侧头发 -->
+    <path android:fillColor="#5A4855"
+        android:pathData="M78,50 C82,58 82,68 78,76 C77,68 76,60 73,54 Z" />
+
+    <!-- 眼睛（左右各一，黑色圆眼 + 白色高光） -->
+    <path android:fillColor="#3A2B33"
+        android:pathData="M45,59 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#3A2B33"
+        android:pathData="M63,59 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M44,57.5 m-1.4,0 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M62,57.5 m-1.4,0 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0" />
+
+    <!-- 腮红 -->
+    <path android:fillColor="#FFB3C6"
+        android:pathData="M39,67 m-3.5,0 a3.5,2.4 0 1,0 7,0 a3.5,2.4 0 1,0 -7,0" />
+    <path android:fillColor="#FFB3C6"
+        android:pathData="M69,67 m-3.5,0 a3.5,2.4 0 1,0 7,0 a3.5,2.4 0 1,0 -7,0" />
+
+    <!-- 微笑（用描边弧线） -->
+    <path
+        android:strokeColor="#B5657A"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M49,69 Q54,73 59,69" />
+</vector>

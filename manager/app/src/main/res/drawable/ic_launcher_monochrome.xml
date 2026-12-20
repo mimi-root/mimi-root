@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 自适应图标单色层（主题图标用） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M31,38 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M77,38 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M54,28 C37,28 27,40 27,56 C27,68 33,74 39,80 L69,80 C75,74 81,68 81,56 C81,40 71,28 54,28 Z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M54,36 C41,36 33,46 33,58 C33,70 42,79 54,79 C66,79 75,70 75,58 C75,46 67,36 54,36 Z" />
+</vector>

@@ -75,7 +75,7 @@ fun MimiApp() {
 
     Scaffold(
         topBar = {
-            TopAppBar(title = { Text("Mimi Manager") })
+            TopAppBar(title = { Text("Mimi Root") })
         },
         bottomBar = {
             // Material 3 的 NavigationBar 是 BottomNavigation 的对应组件
