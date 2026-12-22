@@ -1,6 +1,0 @@
-id=mimi-safe-mode
-name=Mimi Safe Mode
-version=v0.1
-versionCode=1
-author=Mimi
-description=Mimi 救砖模块：开机写入 disable 标记并停止正在运行的 rootd
